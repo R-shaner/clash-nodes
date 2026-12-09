@@ -1,0 +1,23 @@
+{
+  "updated": "2026-12-09 12:43 UTC",
+  "sources": 494,
+  "sources_with_nodes": 382,
+  "sources_alive": 244,
+  "parsed": 687103,
+  "after_dedupe": 1500,
+  "delay_ok": 32,
+  "final": 19,
+  "countries": {
+    "US": 2,
+    "FR": 1,
+    "NL": 5,
+    "GB": 1,
+    "JP": 1,
+    "PL": 3,
+    "FI": 1,
+    "DE": 2,
+    "CH": 2,
+    "BG": 1
+  },
+  "seconds": 218
+}

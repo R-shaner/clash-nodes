@@ -1,0 +1,360 @@
+# updated: 2026-12-09 12:43 UTC
+mixed-port: 7890
+allow-lan: false
+mode: rule
+log-level: info
+ipv6: false
+unified-delay: true
+tcp-concurrent: true
+profile:
+  store-selected: true
+dns:
+  enable: true
+  ipv6: false
+  enhanced-mode: fake-ip
+  fake-ip-range: 198.18.0.1/16
+  fake-ip-filter:
+  - '*.lan'
+  - +.local
+  - +.msftconnecttest.com
+  - +.msftncsi.com
+  - localhost.ptlogin2.qq.com
+  default-nameserver:
+  - 223.5.5.5
+  - 119.29.29.29
+  proxy-server-nameserver:
+  - 223.5.5.5
+  - 119.29.29.29
+  nameserver:
+  - https://doh.pub/dns-query
+  - https://dns.alidns.com/dns-query
+  fallback:
+  - https://1.1.1.1/dns-query#🚀 节点选择
+  - https://8.8.8.8/dns-query#🚀 节点选择
+  fallback-filter:
+    geoip: true
+    geoip-code: CN
+    ipcidr:
+    - 240.0.0.0/4
+proxies:
+- name: 🇺🇸 US-01 26.2MB/s
+  type: ss
+  server: 45.86.51.18
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇺🇸 US-02 25.1MB/s
+  type: ss
+  server: 173.244.56.9
+  port: 443
+  cipher: aes-128-gcm
+  password: shadowsocks
+  udp: true
+- name: 🇫🇷 FR-01 21.5MB/s
+  server: v1fr4.stablenode.cloud
+  port: 45106
+  sni: v1fr4.stablenode.cloud
+  up: 300
+  down: 500
+  skip-cert-verify: false
+  type: hysteria2
+  password: 8d8eb806-3a91-4eca-8103-d47908cd72f2
+  obfs: salamander
+  obfs-password: 7lxfFHnxyPtOOafv
+- name: 🇳🇱 NL-01 14.1MB/s
+  type: hysteria2
+  server: nl.minon.pro
+  port: 443
+  password: c88aef5e-f53f-49e8-967e-dae4f4647eb2:c88aef5e-f53f-49e8-967e-dae4f4647eb2
+  sni: nl.minon.pro
+- name: 🇳🇱 NL-02 13.9MB/s
+  type: hysteria2
+  server: 31.58.118.183
+  port: 443
+  password: cf4bb54a-7b88-4edf-962b-8068c7ecfffa
+  sni: dc1.evilnet.lat
+  skip-cert-verify: true
+- name: 🇳🇱 NL-03 12.0MB/s
+  type: ss
+  server: 193.29.139.132
+  port: 8080
+  cipher: chacha20-ietf-poly1305
+  password: k1dBOmOB4oqi7Ump37a1bQ
+  udp: true
+- name: 🇳🇱 NL-04 10.4MB/s
+  type: vless
+  server: 178.254.168.56
+  port: 443
+  udp: true
+  uuid: 23330bd9-62f9-0001-b0a2-41c7951bb51b
+  flow: xtls-rprx-vision
+  tls: true
+  servername: brointelengence.com
+  reality-opts:
+    public-key: 6VMgXXhZdJCiOG05EyK_zTHh00kpFGrZJeZIEPgqhjY
+    short-id: 1c3e8241a8743df9
+  client-fingerprint: chrome
+- name: 🇬🇧 GB-01 9.0MB/s
+  type: vless
+  server: 157.228.64.73
+  port: 443
+  udp: true
+  uuid: aa96f68a-f7db-5d37-a071-de1e5216228e
+  tls: true
+  servername: aera-reserve.duckdns.org
+  reality-opts:
+    public-key: 2YpmJrld7oOhI76U0LaU-orxCmPiyWKztRZctECUSR8
+    short-id: 6bd1201dde9fb11c
+  client-fingerprint: firefox
+- name: 🇯🇵 JP-01 8.9MB/s
+  type: ss
+  server: 8.216.18.139
+  port: 5555
+  cipher: aes-256-gcm
+  password: '123456'
+  udp: true
+- name: 🇵🇱 PL-01 8.6MB/s
+  type: trojan
+  server: 151.115.101.137
+  port: 443
+  udp: true
+  password: BYJqNZa-zcV4DwuboogRHBc2RknDEKHV
+  sni: static.24ip.me
+- name: 🇫🇮 FI-01 8.6MB/s
+  type: hysteria2
+  server: 81.177.219.9
+  port: 443
+  password: 95317ccf-0184-0001-a6c9-2157338f3f94
+  sni: qospnctxoflmacqsro.fcloudservices.site
+- name: 🇵🇱 PL-02 8.3MB/s
+  type: vless
+  server: mirror-poland.peregrine-sub.net
+  port: 25320
+  uuid: 53a44f0c-a480-4042-802c-92e796ed77c9
+  network: tcp
+  flow: xtls-rprx-vision
+  servername: mirror-poland.peregrine-sub.net
+  client-fingerprint: firefox
+  udp: true
+  tls: true
+  reality-opts:
+    public-key: B83DAn301ykYkwRRmvkZwB_3YAIuZxlC7LsROat4sk4
+    short-id: f87d50c26ab9ee8e
+- name: 🇩🇪 DE-01 7.6MB/s
+  type: ss
+  server: 80.253.251.2
+  port: 1080
+  cipher: chacha20-ietf-poly1305
+  password: lPqY7vP1FQ6EN47cUqw2a5tZXA_GAqF_
+  udp: true
+- name: 🇩🇪 DE-02 7.0MB/s
+  type: vless
+  server: 132.243.242.216
+  port: 9543
+  udp: true
+  uuid: 54b7761a-113d-4f4c-8552-95cf3e314f15
+  flow: xtls-rprx-vision
+  tls: true
+  servername: storage.yandexcloud.net
+  reality-opts:
+    public-key: M6Ck7wUfOLhQl4582CBnaXwscPEP6SCpdEkUDzoj4Fc
+    short-id: 123abcdf
+  client-fingerprint: firefox
+- name: 🇨🇭 CH-01 4.7MB/s
+  server: 143.246.202.102
+  port: 8010
+  type: vless
+  uuid: 43875cea-4940-4e9c-8362-b3858171968f
+  udp: true
+  tls: true
+  servername: ch2.skskks.top
+  client-fingerprint: chrome
+  network: xhttp
+  xhttp-opts:
+    path: /xh
+    host: ch2.skskks.top
+    mode: auto
+- name: 🇳🇱 NL-05 4.1MB/s
+  type: vless
+  server: 2.27.12.161
+  port: 8443
+  udp: true
+  uuid: 1b62ebfb-0329-42c5-b26c-358c9efa8a14
+  tls: true
+  servername: www.bing.com
+  reality-opts:
+    public-key: 6B80eGvZTu3nok29MYn4INX5PGYYreEMi_Y6uuxVaBA
+    short-id: be7988e8
+  client-fingerprint: firefox
+  network: grpc
+  grpc-opts:
+    grpc-service-name: opentun-grpc
+- name: 🇵🇱 PL-03 1.5MB/s
+  type: vless
+  server: 188.130.231.32
+  port: 8506
+  udp: true
+  uuid: 54f2a3cb-2be8-4fc9-bc18-2a981800af2a
+  flow: xtls-rprx-vision
+  tls: true
+  servername: kivoro.karzino-connected.com
+  client-fingerprint: firefox
+- name: 🇨🇭 CH-02 1.2MB/s
+  type: ss
+  server: leviko-ch4663.shopingggg.ir
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇧🇬 BG-01 0.6MB/s
+  type: vless
+  server: 45.137.201.93
+  port: 443
+  uuid: 06285b43-b428-4512-9e49-715154406d4a
+  network: tcp
+  flow: xtls-rprx-vision
+  servername: bl3-mwscloud.msemse.ru
+  client-fingerprint: firefox
+  udp: true
+  tls: true
+  reality-opts:
+    public-key: yZuRk-wlaVq72CKdr_z9L33HUE2zNYJxjX0GfvwlJwM
+    short-id: bf1e9d96359b4450
+proxy-groups:
+- name: 🚀 节点选择
+  type: select
+  proxies:
+  - ♻️ 自动选择
+  - 🔯 故障转移
+  - 🖐 手动选择
+  - 🇳🇱 荷兰
+  - 🇵🇱 PL
+  - 🇺🇸 美国
+  - 🇩🇪 德国
+  - 🇨🇭 CH
+  - 🇫🇷 法国
+  - 🇬🇧 英国
+  - 🇯🇵 日本
+  - 🇫🇮 FI
+  - 🇧🇬 BG
+  - DIRECT
+- name: ♻️ 自动选择
+  type: url-test
+  url: https://www.gstatic.com/generate_204
+  interval: 300
+  tolerance: 50
+  proxies: &id001
+  - 🇺🇸 US-01 26.2MB/s
+  - 🇺🇸 US-02 25.1MB/s
+  - 🇫🇷 FR-01 21.5MB/s
+  - 🇳🇱 NL-01 14.1MB/s
+  - 🇳🇱 NL-02 13.9MB/s
+  - 🇳🇱 NL-03 12.0MB/s
+  - 🇳🇱 NL-04 10.4MB/s
+  - 🇬🇧 GB-01 9.0MB/s
+  - 🇯🇵 JP-01 8.9MB/s
+  - 🇵🇱 PL-01 8.6MB/s
+  - 🇫🇮 FI-01 8.6MB/s
+  - 🇵🇱 PL-02 8.3MB/s
+  - 🇩🇪 DE-01 7.6MB/s
+  - 🇩🇪 DE-02 7.0MB/s
+  - 🇨🇭 CH-01 4.7MB/s
+  - 🇳🇱 NL-05 4.1MB/s
+  - 🇵🇱 PL-03 1.5MB/s
+  - 🇨🇭 CH-02 1.2MB/s
+  - 🇧🇬 BG-01 0.6MB/s
+- name: 🔯 故障转移
+  type: fallback
+  url: https://www.gstatic.com/generate_204
+  interval: 300
+  proxies: *id001
+- name: 🖐 手动选择
+  type: select
+  proxies: *id001
+- name: 🇳🇱 荷兰
+  type: url-test
+  url: https://www.gstatic.com/generate_204
+  interval: 300
+  tolerance: 50
+  proxies:
+  - 🇳🇱 NL-01 14.1MB/s
+  - 🇳🇱 NL-02 13.9MB/s
+  - 🇳🇱 NL-03 12.0MB/s
+  - 🇳🇱 NL-04 10.4MB/s
+  - 🇳🇱 NL-05 4.1MB/s
+- name: 🇵🇱 PL
+  type: url-test
+  url: https://www.gstatic.com/generate_204
+  interval: 300
+  tolerance: 50
+  proxies:
+  - 🇵🇱 PL-01 8.6MB/s
+  - 🇵🇱 PL-02 8.3MB/s
+  - 🇵🇱 PL-03 1.5MB/s
+- name: 🇺🇸 美国
+  type: url-test
+  url: https://www.gstatic.com/generate_204
+  interval: 300
+  tolerance: 50
+  proxies:
+  - 🇺🇸 US-01 26.2MB/s
+  - 🇺🇸 US-02 25.1MB/s
+- name: 🇩🇪 德国
+  type: url-test
+  url: https://www.gstatic.com/generate_204
+  interval: 300
+  tolerance: 50
+  proxies:
+  - 🇩🇪 DE-01 7.6MB/s
+  - 🇩🇪 DE-02 7.0MB/s
+- name: 🇨🇭 CH
+  type: url-test
+  url: https://www.gstatic.com/generate_204
+  interval: 300
+  tolerance: 50
+  proxies:
+  - 🇨🇭 CH-01 4.7MB/s
+  - 🇨🇭 CH-02 1.2MB/s
+- name: 🇫🇷 法国
+  type: url-test
+  url: https://www.gstatic.com/generate_204
+  interval: 300
+  tolerance: 50
+  proxies:
+  - 🇫🇷 FR-01 21.5MB/s
+- name: 🇬🇧 英国
+  type: url-test
+  url: https://www.gstatic.com/generate_204
+  interval: 300
+  tolerance: 50
+  proxies:
+  - 🇬🇧 GB-01 9.0MB/s
+- name: 🇯🇵 日本
+  type: url-test
+  url: https://www.gstatic.com/generate_204
+  interval: 300
+  tolerance: 50
+  proxies:
+  - 🇯🇵 JP-01 8.9MB/s
+- name: 🇫🇮 FI
+  type: url-test
+  url: https://www.gstatic.com/generate_204
+  interval: 300
+  tolerance: 50
+  proxies:
+  - 🇫🇮 FI-01 8.6MB/s
+- name: 🇧🇬 BG
+  type: url-test
+  url: https://www.gstatic.com/generate_204
+  interval: 300
+  tolerance: 50
+  proxies:
+  - 🇧🇬 BG-01 0.6MB/s
+rules:
+- GEOSITE,private,DIRECT
+- GEOIP,private,DIRECT,no-resolve
+- GEOSITE,category-ads-all,REJECT
+- GEOSITE,cn,DIRECT
+- GEOIP,CN,DIRECT
+- MATCH,🚀 节点选择
