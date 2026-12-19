@@ -1,0 +1,669 @@
+# updated: 2026-12-19 18:23 UTC
+mixed-port: 7890
+allow-lan: false
+mode: rule
+log-level: info
+ipv6: false
+unified-delay: true
+tcp-concurrent: true
+profile:
+  store-selected: true
+dns:
+  enable: true
+  ipv6: false
+  enhanced-mode: fake-ip
+  fake-ip-range: 198.18.0.1/16
+  fake-ip-filter:
+  - '*.lan'
+  - +.local
+  - +.msftconnecttest.com
+  - +.msftncsi.com
+  - localhost.ptlogin2.qq.com
+  default-nameserver:
+  - 223.5.5.5
+  - 119.29.29.29
+  proxy-server-nameserver:
+  - 223.5.5.5
+  - 119.29.29.29
+  nameserver:
+  - https://doh.pub/dns-query
+  - https://dns.alidns.com/dns-query
+  fallback:
+  - https://1.1.1.1/dns-query#🚀 节点选择
+  - https://8.8.8.8/dns-query#🚀 节点选择
+  fallback-filter:
+    geoip: true
+    geoip-code: CN
+    ipcidr:
+    - 240.0.0.0/4
+proxies:
+- name: 🇺🇸 US-01 40.5MB/s
+  type: vmess
+  server: 45.43.192.33
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: true
+- name: 🇺🇸 US-02 40.3MB/s
+  type: vmess
+  server: 45.43.192.24
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: true
+- name: 🇺🇸 US-03 39.5MB/s
+  type: vless
+  server: 45.43.192.34
+  port: 52014
+  udp: true
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  flow: xtls-rprx-vision
+  tls: true
+  servername: cloudflare.com
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  client-fingerprint: chrome
+- name: 🇺🇸 US-04 33.4MB/s
+  type: ss
+  server: 185.242.5.114
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇺🇸 US-05 27.3MB/s
+  type: ss
+  server: 67.220.70.102
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇺🇸 US-06 24.3MB/s
+  type: ss
+  server: 79.110.53.234
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇺🇸 US-07 21.7MB/s
+  type: ss
+  server: 172.111.36.151
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇺🇸 US-08 21.2MB/s
+  type: ss
+  server: 38.107.226.37
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇺🇸 US-09 21.1MB/s
+  type: vless
+  server: 68.67.199.106
+  port: 52014
+  udp: true
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  flow: xtls-rprx-vision
+  tls: true
+  servername: cloudflare.com
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  client-fingerprint: chrome
+- name: 🇺🇸 US-10 21.0MB/s
+  type: vless
+  server: 15.204.73.189
+  port: 443
+  udp: true
+  uuid: a061d5a3-c962-4d05-978d-b3e14d667165
+  tls: true
+  servername: hive.codes
+  reality-opts:
+    public-key: _dEVhyu4A7XiGfGIjw_OmIHQSGQOC1RkjqFGI1yinRc
+    short-id: c9
+  client-fingerprint: chrome
+- name: 🇺🇸 US-11 20.7MB/s
+  type: ss
+  server: 38.128.66.142
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇺🇸 US-12 19.2MB/s
+  type: vless
+  server: 193.151.161.16
+  port: 52014
+  udp: true
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  flow: xtls-rprx-vision
+  tls: true
+  servername: cloudflare.com
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  client-fingerprint: random
+- name: 🇺🇸 US-13 18.3MB/s
+  type: ss
+  server: 38.64.138.2
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇺🇸 US-14 17.7MB/s
+  type: ss
+  server: 62.169.132.209
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇺🇸 US-15 17.7MB/s
+  type: vless
+  server: 5.161.29.23
+  port: 443
+  udp: true
+  uuid: cdb5ab76-8610-45d9-b22d-dbb351e2b135
+  flow: xtls-rprx-vision
+  tls: true
+  servername: www.python.org
+  reality-opts:
+    public-key: IYPQm99cxRVVB_mrSBDHwfcuuCLBN0VtBmVf7Ad8Gjk
+    short-id: f79125b987dc2e81
+  client-fingerprint: chrome
+- name: 🇫🇷 FR-01 16.5MB/s
+  server: v13fr2.stableq.top
+  port: 45101
+  sni: v13fr2.stableq.top
+  up: 300
+  down: 300
+  skip-cert-verify: false
+  type: hysteria2
+  password: 18828de0-acf6-465f-ad8f-b6adda0ce472
+  obfs: salamander
+  obfs-password: sAShAaLP9v98OCbd
+- name: 🇯🇵 JP-01 13.1MB/s
+  type: vmess
+  server: 161.33.20.255
+  port: 8880
+  uuid: e0856508-d693-450a-a099-455091dc4f25
+  alterId: 0
+  cipher: auto
+  udp: true
+  network: ws
+  ws-opts:
+    path: /e0856508-d693-450a-a099-455091dc4f25-vm
+    headers:
+      Host: 161.33.20.255
+- name: 🇭🇰 HK-01 11.0MB/s
+  server: v10hk30.stableq.top
+  port: 45703
+  sni: v10hk30.stableq.top
+  up: 500
+  down: 200
+  skip-cert-verify: false
+  type: hysteria2
+  password: 18828de0-acf6-465f-ad8f-b6adda0ce472
+  obfs: salamander
+  obfs-password: Jp47s2DVexsPg1Lt
+- name: 🇩🇪 DE-01 10.9MB/s
+  type: hysteria2
+  server: roast.cloudapp.info
+  port: 443
+  password: 8f8fff16-da19-4ad6-afe9-3d762806b15d
+  sni: roast.cloudapp.info
+- name: 🇫🇷 FR-02 9.9MB/s
+  type: vmess
+  server: 178.93.91.15
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: true
+- name: 🇳🇱 NL-01 9.9MB/s
+  type: vmess
+  server: 95.155.131.96
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: true
+- name: 🇫🇷 FR-03 9.9MB/s
+  type: ss
+  server: 91.134.35.71
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇧🇪 BE-01 9.8MB/s
+  type: vmess
+  server: 82.152.192.167
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: true
+- name: 🇫🇷 FR-04 9.8MB/s
+  type: vmess
+  server: 91.134.35.106
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: true
+- name: 🇧🇪 BE-02 9.7MB/s
+  type: vmess
+  server: 82.152.192.201
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: true
+- name: 🇩🇪 DE-02 9.7MB/s
+  type: vmess
+  server: 212.60.154.8
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: true
+- name: 🇳🇱 NL-02 9.7MB/s
+  type: vmess
+  server: 217.217.212.60
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: true
+- name: 🇫🇷 FR-05 9.5MB/s
+  type: ss
+  server: 178.93.91.9
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇳🇱 NL-03 9.4MB/s
+  type: vmess
+  server: 82.23.165.17
+  port: 1270
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+- name: 🇳🇱 NL-04 9.3MB/s
+  type: ss
+  server: 82.38.31.186
+  port: 8080
+  cipher: chacha20-ietf-poly1305
+  password: k1dBOmOB4oqi7Ump37a1bQ
+  udp: true
+- name: 🇫🇷 FR-06 9.2MB/s
+  type: vmess
+  server: 178.92.58.33
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: true
+- name: 🇨🇿 CZ-01 9.2MB/s
+  type: vless
+  server: 91.146.124.16
+  port: 52014
+  udp: true
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  flow: xtls-rprx-vision
+  tls: true
+  servername: cloudflare.com
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  client-fingerprint: chrome
+- name: 🇫🇷 FR-07 9.1MB/s
+  type: vmess
+  server: 178.92.58.44
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: true
+- name: 🇳🇱 NL-05 8.9MB/s
+  type: vmess
+  server: 82.23.165.62
+  port: 1270
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+- name: 🇸🇪 SE-01 8.5MB/s
+  type: vmess
+  server: 138.199.55.230
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: true
+- name: 🇬🇧 GB-01 8.5MB/s
+  type: ss
+  server: 149.7.16.27
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇬🇧 GB-02 8.3MB/s
+  type: hysteria2
+  server: 51.89.194.151
+  port: 8445
+  password: capadm402393c2:nAtbMaTZhREvAsAS1afUty5W
+  sni: vpn.local
+  skip-cert-verify: true
+  obfs: salamander
+  obfs-password: rmPifBmgj3g17UcS
+- name: 🇨🇭 CH-01 8.3MB/s
+  type: vmess
+  server: 186.190.215.194
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+- name: 🇩🇪 DE-03 7.8MB/s
+  type: hysteria2
+  server: 89.163.239.238
+  port: 8444
+  password: capadm541bb988:9jJe6TXbuhsCIr5HoIRDrqK0
+  sni: vpn.local
+  skip-cert-verify: true
+  obfs: salamander
+  obfs-password: lBMApke34h6s7Lsb
+- name: 🇨🇭 CH-02 7.8MB/s
+  type: ss
+  server: 23.166.88.65
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇳🇱 NL-06 7.4MB/s
+  type: ss
+  server: 89.222.112.210
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇨🇭 CH-03 7.3MB/s
+  type: ss
+  server: 186.190.215.124
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇫🇷 FR-08 6.5MB/s
+  type: vmess
+  server: 167.17.64.193
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: true
+- name: 🇻🇳 VN-01 5.2MB/s
+  type: hysteria2
+  server: 38.60.230.190
+  port: 16001
+  password: s9meWf9ec1l5zDfj
+  sni: vn-ln-1.nebulacloud.win
+- name: 🇩🇪 DE-04 0.7MB/s
+  type: trojan
+  server: sclass-c2.catcat321.com
+  port: 20003
+  udp: true
+  password: ca71cf46-cebd-42f1-8c1f-42f60dac6246
+  sni: hk.catxstar.com
+proxy-groups:
+- name: 🚀 节点选择
+  type: select
+  proxies:
+  - ♻️ 自动选择
+  - 🔯 故障转移
+  - 🖐 手动选择
+  - 🇺🇸 美国
+  - 🇫🇷 法国
+  - 🇳🇱 荷兰
+  - 🇩🇪 德国
+  - 🇨🇭 CH
+  - 🇧🇪 BE
+  - 🇬🇧 英国
+  - 🇯🇵 日本
+  - 🇭🇰 香港
+  - 🇨🇿 CZ
+  - 🇸🇪 SE
+  - 🇻🇳 VN
+  - DIRECT
+- name: ♻️ 自动选择
+  type: url-test
+  url: https://www.gstatic.com/generate_204
+  interval: 300
+  tolerance: 50
+  proxies: &id001
+  - 🇺🇸 US-01 40.5MB/s
+  - 🇺🇸 US-02 40.3MB/s
+  - 🇺🇸 US-03 39.5MB/s
+  - 🇺🇸 US-04 33.4MB/s
+  - 🇺🇸 US-05 27.3MB/s
+  - 🇺🇸 US-06 24.3MB/s
+  - 🇺🇸 US-07 21.7MB/s
+  - 🇺🇸 US-08 21.2MB/s
+  - 🇺🇸 US-09 21.1MB/s
+  - 🇺🇸 US-10 21.0MB/s
+  - 🇺🇸 US-11 20.7MB/s
+  - 🇺🇸 US-12 19.2MB/s
+  - 🇺🇸 US-13 18.3MB/s
+  - 🇺🇸 US-14 17.7MB/s
+  - 🇺🇸 US-15 17.7MB/s
+  - 🇫🇷 FR-01 16.5MB/s
+  - 🇯🇵 JP-01 13.1MB/s
+  - 🇭🇰 HK-01 11.0MB/s
+  - 🇩🇪 DE-01 10.9MB/s
+  - 🇫🇷 FR-02 9.9MB/s
+  - 🇳🇱 NL-01 9.9MB/s
+  - 🇫🇷 FR-03 9.9MB/s
+  - 🇧🇪 BE-01 9.8MB/s
+  - 🇫🇷 FR-04 9.8MB/s
+  - 🇧🇪 BE-02 9.7MB/s
+  - 🇩🇪 DE-02 9.7MB/s
+  - 🇳🇱 NL-02 9.7MB/s
+  - 🇫🇷 FR-05 9.5MB/s
+  - 🇳🇱 NL-03 9.4MB/s
+  - 🇳🇱 NL-04 9.3MB/s
+  - 🇫🇷 FR-06 9.2MB/s
+  - 🇨🇿 CZ-01 9.2MB/s
+  - 🇫🇷 FR-07 9.1MB/s
+  - 🇳🇱 NL-05 8.9MB/s
+  - 🇸🇪 SE-01 8.5MB/s
+  - 🇬🇧 GB-01 8.5MB/s
+  - 🇬🇧 GB-02 8.3MB/s
+  - 🇨🇭 CH-01 8.3MB/s
+  - 🇩🇪 DE-03 7.8MB/s
+  - 🇨🇭 CH-02 7.8MB/s
+  - 🇳🇱 NL-06 7.4MB/s
+  - 🇨🇭 CH-03 7.3MB/s
+  - 🇫🇷 FR-08 6.5MB/s
+  - 🇻🇳 VN-01 5.2MB/s
+  - 🇩🇪 DE-04 0.7MB/s
+- name: 🔯 故障转移
+  type: fallback
+  url: https://www.gstatic.com/generate_204
+  interval: 300
+  proxies: *id001
+- name: 🖐 手动选择
+  type: select
+  proxies: *id001
+- name: 🇺🇸 美国
+  type: url-test
+  url: https://www.gstatic.com/generate_204
+  interval: 300
+  tolerance: 50
+  proxies:
+  - 🇺🇸 US-01 40.5MB/s
+  - 🇺🇸 US-02 40.3MB/s
+  - 🇺🇸 US-03 39.5MB/s
+  - 🇺🇸 US-04 33.4MB/s
+  - 🇺🇸 US-05 27.3MB/s
+  - 🇺🇸 US-06 24.3MB/s
+  - 🇺🇸 US-07 21.7MB/s
+  - 🇺🇸 US-08 21.2MB/s
+  - 🇺🇸 US-09 21.1MB/s
+  - 🇺🇸 US-10 21.0MB/s
+  - 🇺🇸 US-11 20.7MB/s
+  - 🇺🇸 US-12 19.2MB/s
+  - 🇺🇸 US-13 18.3MB/s
+  - 🇺🇸 US-14 17.7MB/s
+  - 🇺🇸 US-15 17.7MB/s
+- name: 🇫🇷 法国
+  type: url-test
+  url: https://www.gstatic.com/generate_204
+  interval: 300
+  tolerance: 50
+  proxies:
+  - 🇫🇷 FR-01 16.5MB/s
+  - 🇫🇷 FR-02 9.9MB/s
+  - 🇫🇷 FR-03 9.9MB/s
+  - 🇫🇷 FR-04 9.8MB/s
+  - 🇫🇷 FR-05 9.5MB/s
+  - 🇫🇷 FR-06 9.2MB/s
+  - 🇫🇷 FR-07 9.1MB/s
+  - 🇫🇷 FR-08 6.5MB/s
+- name: 🇳🇱 荷兰
+  type: url-test
+  url: https://www.gstatic.com/generate_204
+  interval: 300
+  tolerance: 50
+  proxies:
+  - 🇳🇱 NL-01 9.9MB/s
+  - 🇳🇱 NL-02 9.7MB/s
+  - 🇳🇱 NL-03 9.4MB/s
+  - 🇳🇱 NL-04 9.3MB/s
+  - 🇳🇱 NL-05 8.9MB/s
+  - 🇳🇱 NL-06 7.4MB/s
+- name: 🇩🇪 德国
+  type: url-test
+  url: https://www.gstatic.com/generate_204
+  interval: 300
+  tolerance: 50
+  proxies:
+  - 🇩🇪 DE-01 10.9MB/s
+  - 🇩🇪 DE-02 9.7MB/s
+  - 🇩🇪 DE-03 7.8MB/s
+  - 🇩🇪 DE-04 0.7MB/s
+- name: 🇨🇭 CH
+  type: url-test
+  url: https://www.gstatic.com/generate_204
+  interval: 300
+  tolerance: 50
+  proxies:
+  - 🇨🇭 CH-01 8.3MB/s
+  - 🇨🇭 CH-02 7.8MB/s
+  - 🇨🇭 CH-03 7.3MB/s
+- name: 🇧🇪 BE
+  type: url-test
+  url: https://www.gstatic.com/generate_204
+  interval: 300
+  tolerance: 50
+  proxies:
+  - 🇧🇪 BE-01 9.8MB/s
+  - 🇧🇪 BE-02 9.7MB/s
+- name: 🇬🇧 英国
+  type: url-test
+  url: https://www.gstatic.com/generate_204
+  interval: 300
+  tolerance: 50
+  proxies:
+  - 🇬🇧 GB-01 8.5MB/s
+  - 🇬🇧 GB-02 8.3MB/s
+- name: 🇯🇵 日本
+  type: url-test
+  url: https://www.gstatic.com/generate_204
+  interval: 300
+  tolerance: 50
+  proxies:
+  - 🇯🇵 JP-01 13.1MB/s
+- name: 🇭🇰 香港
+  type: url-test
+  url: https://www.gstatic.com/generate_204
+  interval: 300
+  tolerance: 50
+  proxies:
+  - 🇭🇰 HK-01 11.0MB/s
+- name: 🇨🇿 CZ
+  type: url-test
+  url: https://www.gstatic.com/generate_204
+  interval: 300
+  tolerance: 50
+  proxies:
+  - 🇨🇿 CZ-01 9.2MB/s
+- name: 🇸🇪 SE
+  type: url-test
+  url: https://www.gstatic.com/generate_204
+  interval: 300
+  tolerance: 50
+  proxies:
+  - 🇸🇪 SE-01 8.5MB/s
+- name: 🇻🇳 VN
+  type: url-test
+  url: https://www.gstatic.com/generate_204
+  interval: 300
+  tolerance: 50
+  proxies:
+  - 🇻🇳 VN-01 5.2MB/s
+rules:
+- GEOSITE,private,DIRECT
+- GEOIP,private,DIRECT,no-resolve
+- GEOSITE,category-ads-all,REJECT
+- GEOSITE,cn,DIRECT
+- GEOIP,CN,DIRECT
+- MATCH,🚀 节点选择
