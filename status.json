@@ -1,0 +1,32 @@
+{
+  "updated": "2027-01-02 06:00 UTC",
+  "sources": 505,
+  "sources_with_nodes": 387,
+  "sources_alive": 312,
+  "parsed": 906877,
+  "after_dedupe": 1500,
+  "delay_ok": 159,
+  "final": 83,
+  "countries": {
+    "US": 15,
+    "CA": 3,
+    "GB": 12,
+    "FR": 11,
+    "NL": 6,
+    "ES": 2,
+    "DE": 11,
+    "BE": 1,
+    "AT": 3,
+    "CH": 2,
+    "BG": 1,
+    "IT": 2,
+    "TR": 1,
+    "IL": 1,
+    "JP": 5,
+    "PL": 1,
+    "SG": 4,
+    "HK": 1,
+    "TW": 1
+  },
+  "seconds": 274
+}
